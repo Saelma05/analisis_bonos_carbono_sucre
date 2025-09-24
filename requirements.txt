@@ -1,0 +1,7 @@
+streamlit
+pandas
+geopandas
+folium
+plotly
+streamlit-folium
+branca
